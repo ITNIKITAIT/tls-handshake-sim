@@ -1,5 +1,5 @@
 #!/bin/sh
-# Root CA, certificates for nodes A–F, and a fake CA with the same name for the attack demo.
+# Root CA, certificates for nodes A-F, and a fake CA with the same name for the attack demo.
 set -e
 cd "$(dirname "$0")"
 rm -rf certs
@@ -18,4 +18,4 @@ for node in A B C D E F; do
   rm "$node.csr" "fake-$node.csr"
 done
 
-echo "certs/: Lab Root CA, nodes A–F signed by it, fake CA + forged certificates fake-A…fake-F"
+echo "certs/: Lab Root CA, nodes A-F signed by it, fake CA + forged certificates fake-A...fake-F"
