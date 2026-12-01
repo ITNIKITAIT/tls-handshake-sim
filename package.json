@@ -1,0 +1,13 @@
+{
+  "name": "tls-handshake-sim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TLS handshake simulation over a mesh of nodes with a root CA, slow radio links and routed broadcast",
+  "scripts": {
+    "certs": "sh certs.sh",
+    "start": "node start.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
